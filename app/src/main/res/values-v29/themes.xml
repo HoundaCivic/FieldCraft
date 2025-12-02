@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <style name="Theme.Material3.DayNight" parent="Theme.Material3.DayNight.NoActionBar">
+        <item name="windowActionBar">false</item>
+        <item name="windowNoTitle">true</item>
+        <item name="android:statusBarColor">@color/fc_statusBar</item>
+        <item name="android:navigationBarColor">@color/fc_navBar</item>
+        <item name="android:windowBackground">@color/fc_background</item>
+        <item name="android:forceDarkAllowed">false</item>
+    </style>
+</resources>
